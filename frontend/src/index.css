@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-bg text-gray-100; }
+
+/* Dark theme: cards, text and borders across the app. Components keep
+   their original Tailwind utility classes (bg-white, text-gray-*,
+   border-gray-*); these overrides remap those tokens to the dark
+   palette in one place instead of touching every file. */
+.bg-white { background-color: theme('colors.card') !important; }
+.bg-bg { background-color: theme('colors.bg') !important; }
+
+.text-gray-800, .text-gray-700, .text-gray-600 { color: #CBD5E1 !important; }
+.text-gray-500, .text-gray-400 { color: #8B93B8 !important; }
+.text-gray-900 { color: #F1F5F9 !important; }
+
+.border, .border-t, .border-b, .border-l, .border-r,
+.border-gray-100, .border-gray-200, .border-gray-300,
+.divide-y > * + * { border-color: theme('colors.cardborder') !important; }
+
+input, select, textarea {
+  background-color: #0F1330;
+  color: #E5E7EB;
+}
+input::placeholder, textarea::placeholder { color: #6B7394; }
+
+/* Chart.js renders onto <canvas>, so axis/legend text needs an explicit
+   light color — handled via chart options in the chart components. */

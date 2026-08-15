@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Empire Properties</string>
+    <string name="title_activity_main">Empire Properties</string>
+    <string name="package_name">com.empireproperties.app</string>
+    <string name="custom_url_scheme">com.empireproperties.app</string>
+</resources>
